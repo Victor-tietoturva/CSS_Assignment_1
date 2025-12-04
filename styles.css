@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f7;
+    color: #000;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #003b8e;
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #ffeb3b;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+article,
+section {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 700px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #003b8e;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Descendant selector used to style labels */
+.form-section label {
+    color: #000;
+}
+
+
+input[type="text"] {
+    min-width: 200px;
+}
+
+input,
+select,
+textarea {
+    font-size: 14px;
+    padding: 6px;
+    margin-top: 4px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+fieldset {
+    border: none;
+    margin-top: 10px;
+    padding: 0;
+}
+
+legend {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="submit"] {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #003b8e;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #002080;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1a73e8;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:active {
+    opacity: 0.7;
+}
+
+input:disabled {
+    background-color: #eee;
+}
+
+
+.green.bold {
+    background-color: #003b8e !important;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+img {
+    display: block;
+    margin: 15px auto;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+}
+
+
+img[src*="winter"] {
+    visibility: hidden;
+}
+
+#checklist {
+    background-color: #e9f6ff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 700px;
+}
+
+#checklist .main-list li {
+    margin-bottom: 5px;
+}
+
+.checklist-container {
+    background-image: linear-gradient(#ffffff, #e9f6ff);
+}
+
+.info-text {
+    margin-top: 15px;
+    text-align: center;
+}
+
+input[type="range"] {
+    min-width: 150px;
+    max-width: 250px;
+}
+
+h3 {
+    margin: 6px 11px 4px 9px;
+}
+
+textarea {
+    overflow: auto;
+}
+
+footer {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 13px;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    input,
+    select,
+    textarea {
+        width: 95%;
+    }
+
+    article,
+    section {
+        margin: 15px;
+        padding: 15px;
+    }
+}

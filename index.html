@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laurea University of Applied Sciences - Job Application</title>
+
+<style>
+    /* Internal CSS example */
+    #internalMessage {
+        color: #003b8e;
+        font-weight: bold;
+        text-align: center;
+        margin-top: 10px;
+    }
+</style>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>Laurea University of Applied Sciences</h1>
+    <nav>
+        <a href="#application">Application Form</a>
+        <a href="#quote">Quote</a>
+        <a href="#checklist">Checklist</a>
+    </nav>
+</header>
+
+<!-- Inline CSS example -->
+<p style="background-color:#fff3b0; padding:10px; text-align:center;"></p>
+
+<p id="internalMessage"></p>
+
+<article id="application" class="form-section">
+    <h2>Student Assistant Job Application</h2>
+
+    <form action="/submit" method="POST" autocomplete="on" aria-label="Student job application form">
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Jack Sparrow" required minlength="3" maxlength="40">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Student@student.laurea.fi" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <label for="experience">Years of Experience:</label>
+        <input type="number" id="experience" name="experience" min="0" max="40">
+
+        <label for="salary">Expected Salary Range: <span id="salaryDisplay">3000 €</span></label>
+        <input type="range" id="salary" name="salary" min="1000" max="5000" step="100" value="3000">
+
+        <fieldset>
+            <legend>Job Preferences:</legend>
+            <label><input type="checkbox" name="preference" value="Remote"> Remote Work</label>
+            <label><input type="checkbox" name="preference" value="On Campus"> On Campus</label>
+            <label><input type="checkbox" name="preference" value="Part-Time"> Part-Time</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Job Type:</legend>
+            <label><input type="radio" name="jobtype" value="Assistant" required> Student Assistant</label>
+            <label><input type="radio" name="jobtype" value="Internship"> Internship</label>
+        </fieldset>
+
+        <label for="department">Department:</label>
+        <select id="department" name="department">
+            <option value="it">Information Technology</option>
+            <option value="business">Business</option>
+            <option value="nursing">Nursing</option>
+        </select>
+
+        <label for="campus_pref">Campus Preference:</label>
+        <input list="campuses" id="campus_pref" name="campus_pref">
+        <datalist id="campuses">
+            <option value="Leppävaara">
+            <option value="Otaniemi">
+            <option value="Hyvinkää">
+            <option value="Porvoo">
+        </datalist>
+
+        <label for="motivation">Motivation Letter:</label>
+        <textarea id="motivation" name="motivation" rows="4" placeholder="Why would you like to work with us?"></textarea>
+
+        <label for="referral">Job Position ID (disabled):</label>
+        <input type="text" id="referral" name="referral" value="JOB-POS-001" disabled>
+
+        <label for="app_id">Application ID (readonly):</label>
+        <input type="text" id="app_id" name="app_id" value="LAU2025APP" readonly>
+
+        
+        <input type="submit" value="Send Application" class="green bold">
+
+    </form>
+</article>
+
+<section id="quote">
+    <blockquote>
+        "Hacking is about exploring limits—pushing what can be built or broken." – Mark Zuckerberg
+    </blockquote>
+</section>
+
+<section id="media">
+    <h2>Laurea Media</h2>
+    <img src="Image/Laurea_amk.png" alt="Laurea AMK Image">
+</section>
+
+<section id="checklist" class="checklist-container">
+    <h2>Checklist</h2>
+    <ul class="main-list">
+        <li>Bring updated CV</li>
+        <li>Prepare references</li>
+        <li>Check Laurea career portal</li>
+    </ul>
+    <p class="info-text">
+        For more information, visit
+        <a href="https://www.laurea.fi" target="_blank" rel="noopener noreferrer">Laurea UAS</a>.
+    </p>
+</section>
+
+<footer>
+    <p>2025 Laurea University of Applied Sciences</p>
+</footer>
+
+<script>
+    const salaryInput = document.getElementById('salary');
+    const salaryDisplay = document.getElementById('salaryDisplay');
+    salaryInput.addEventListener('input', () => {
+        salaryDisplay.textContent = salaryInput.value + ' €';
+    });
+</script>
+
+</body>
+</html>
